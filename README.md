@@ -1,5 +1,7 @@
 # Angaar Pizza Co. demo menu
 
+![Angaar Pizza Co. Menu Preview](docs/preview.png)
+
 A Hindi + English pizza menu with table ordering for a made-up shop: photo menu, three sizes,
 cart, a drag-and-drop "make your own pizza" builder with 30 toppings, hover zoom and full screen.
 Customers scan the QR code on their table and send the order straight to the counter; they
